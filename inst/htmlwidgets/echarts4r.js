@@ -65,7 +65,7 @@ HTMLWidgets.widget({
 
         chart = echarts.init(document.getElementById(el.id), x.theme, x.mainOpts);
 
-        opts = evalFun(x.opts);
+        opts = x.opts;
 
         if(x.morphed){
           opts = x.opts[0][x.morphed.default]
