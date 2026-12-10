@@ -9,3 +9,4 @@
 ## Submission comments
 
 - Security fix: strings in chart options were executed as JavaScript, new CRAN release and upversion is quite urgent.
+- Fixed the "Package dependency requirements should not be duplicated." note.
